@@ -1,0 +1,12 @@
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+};
+
+
+// --- M2 SELF-HOSTING INJECTION ---
+if (typeof nextConfig !== 'undefined') { nextConfig.output = 'standalone'; }
+// ---------------------------------
+
+export default nextConfig;

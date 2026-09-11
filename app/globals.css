@@ -29,6 +29,16 @@
   --accent-red: #B91C1C;
   --shadow-premium: 0 0 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(212, 175, 55, 0.05);
   --radius: 8px; /* Sharper, more precision feel */
+  /* === MISSING VARIABLES — REMEDIATED 2026-07-26 === */
+  --bg-white: rgba(10, 10, 11, 0.85);
+  --border-light: rgba(255, 255, 255, 0.05);
+  --border-mid: rgba(255, 255, 255, 0.1);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-gold: 0 0 25px rgba(212, 175, 55, 0.2);
+  --radius-sm: 4px;
+  --accent-green: #10B981;
+  --accent-amber: #F59E0B;
+  --accent-blue-2: #3B82F6;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
